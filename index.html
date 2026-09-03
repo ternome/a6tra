@@ -31,6 +31,15 @@
         padding: 52px 52px 152px;
       }
 
+      .content {
+        display: flex;
+        width: 400px;
+        max-width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
       .avatar-stage {
         display: flex;
         width: 100%;
@@ -54,23 +63,30 @@
         text-align: center;
       }
 
-      a {
-        color: inherit;
+      .profile {
+        color: #9e9e9e;
+      }
+
+      .cta a {
+        color: #0068ff;
         text-decoration: none;
       }
 
-      a:hover,
-      a:focus-visible {
+      .cta a:hover,
+      .cta a:focus-visible {
         text-decoration: underline;
       }
     </style>
   </head>
   <body>
     <main>
-      <div class="avatar-stage">
-        <img class="avatar" src="avatar.svg" alt="">
+      <div class="content">
+        <div class="avatar-stage">
+          <img class="avatar" src="avatar.svg" alt="">
+        </div>
+        <p class="profile">Shifted from Product Design to CPO. Founder Pushkeen.ai. CPO at Lovi.care.<br>🏆 Framer Site of the Month award member.</p>
+        <p class="cta">If you want to buy a6tra.ai reach out <a href="https://x.com/ternome" target="_blank" rel="noopener noreferrer">https://x.com/ternome</a></p>
       </div>
-      <p>If you want to buy a6tra.ai reach out <a href="https://x.com/ternome" target="_blank" rel="noopener noreferrer">https://x.com/ternome</a></p>
     </main>
   </body>
 </html>
