@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="avatar.svg" type="image/svg+xml">
     <title>a6tra.ai</title>
+    <script type="module">
+      if (location.hostname === "www.a6tra.ai" || location.hostname === "a6tra.ai") {
+        const { inject } = await import("./analytics.js");
+        inject({ mode: "production" });
+      }
+    </script>
     <style>
       * {
         box-sizing: border-box;

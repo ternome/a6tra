@@ -1,0 +1,11 @@
+{
+  "name": "a6tra",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html avatar.svg dist/ && cp node_modules/@vercel/analytics/dist/index.mjs dist/analytics.js"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
